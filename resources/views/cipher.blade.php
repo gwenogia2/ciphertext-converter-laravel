@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ciphertext Converter</title>
-    
-    @vite('resources/css/app.css')
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
 
 <div class="container">
 
-    <h1>Ciphertext Converter</h1>
+    <img src="{{ asset('images/iconfile.png') }}" alt="Icon" width="60">
+    <h1>Jane's Ciphertext Converter</h1>
 
     <!-- form buatinput teks, milih metode enkripsi/dekripsi -->
     <form method="POST" action="/convert">
