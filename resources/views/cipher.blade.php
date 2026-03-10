@@ -31,7 +31,7 @@
         <button type="submit">Convert</button>
     </form>
 
-    <!-- Menampilkan hasil jika ada -->
+    <!-- nampilin file kalau ada -->
     @if(isset($result))
         <div class="result">
             <h3>Hasil:</h3>
