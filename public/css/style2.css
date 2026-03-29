@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background gradient */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #c850c0, #4158d0);
+}
+
+/* Center content */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass effect */
+.card {
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #333;
+}
