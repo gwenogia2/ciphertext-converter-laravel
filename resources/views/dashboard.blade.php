@@ -25,7 +25,7 @@
     </div>
 
     <div class="actions">
-        <a href="/login" class="btn logout">Logout</a>
+        <a href="/logout" class="btn logout">Logout</a>
     </div>
 
 </div>

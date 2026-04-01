@@ -147,3 +147,11 @@ button:hover {
     font-size: 40px;
     letter-spacing: 2px;
 }
+
+.error-message {
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(255, 0, 0, 0.2);
+    color: rgb(248, 47, 47);
+    border-radius: 8px;
+}

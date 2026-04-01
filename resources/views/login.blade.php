@@ -10,7 +10,7 @@
     <h1>Login</h1>
 
     <form action="/login" method="POST">
-        <!-- Kalau pakai Laravel, wajib CSRF -->
+       
         @csrf
 
         <div class="form-group">
@@ -23,15 +23,19 @@
             <input type="password" name="password" placeholder="Input your password" required>
         </div>
 
+        @if(session('error'))
+            <div class="error-message">
+                {{ session('error') }}
+            </div>
+        @endif
+
         <div class="form-group">
             <button type="submit">Login</button>
         </div>
     </form>
 
     <p>Don't have an account? <a href="/register">Register</a></p>
-
-    <a href="/dashboard">Dashboard</a>
-</div>
+</div>'
 
 </body>
 </html>

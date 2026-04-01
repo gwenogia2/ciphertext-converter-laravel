@@ -1,12 +1,17 @@
 <?php
 
 namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
+use App\Http\Controllers\Controller;
 
 class DashController extends Controller
 {
     public function index()
     {
-        return view ('dashboard'); //buat nampilin page dashboard nya
+        // cek login
+        if (!session('is_login')) {
+            return redirect('/login');
+        }
+
+        return view('dashboard');
     }
+}
