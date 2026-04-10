@@ -5,6 +5,10 @@ use App\Http\Controllers\CipController;
 
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\DashController;
+use App\Http\Controllers\DaftarPenggunaController;
+
+//daftar pengguna
+Route::get('/daftarpengguna', [DaftarPenggunaController::class, 'index']);
 
 // login page
 Route::get('/login', [LoginController::class, 'index']);
